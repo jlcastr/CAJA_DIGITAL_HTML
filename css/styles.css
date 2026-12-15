@@ -54,10 +54,10 @@ a{color:inherit;text-decoration:none}
 .band{background:#fff;border-top:0.5px solid var(--line);border-bottom:0.5px solid var(--line);padding:16px 0 18px;margin-bottom:6px}
 .band[hidden]{display:none}
 .band .sb{margin:0;padding:0 var(--gx) 10px;font-size:12px;font-weight:600;color:var(--muted);text-transform:uppercase;letter-spacing:1px;text-align:center}
-.lg{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px;padding:0 var(--gx)}
-.l{display:flex;align-items:center;justify-content:center;gap:8px;border:0.5px solid var(--line);border-radius:10px;padding:10px 6px;background:var(--bg);font-size:13px;font-weight:600;color:var(--ink)}
+.lg{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;padding:0 var(--gx)}
+.l{flex:0 1 240px;display:flex;align-items:center;justify-content:center;gap:8px;border:0.5px solid var(--line);border-radius:10px;padding:10px 6px;background:var(--bg);font-size:13px;font-weight:600;color:var(--ink)}
 .l .ic{width:28px;height:28px;border-radius:50%;background:var(--p);color:#fff;display:flex;align-items:center;justify-content:center;font-size:15px;flex:none}
-.l img{max-height:34px;max-width:100%;object-fit:contain}
+.l img{width:100%;height:52px;object-fit:contain;mix-blend-mode:multiply}
 .l.add{border:1px dashed var(--muted);background:transparent;color:var(--muted);font-weight:400}
 .l.add .ic{background:transparent;border:1px dashed var(--muted);color:var(--muted)}
 
@@ -101,7 +101,7 @@ a{color:inherit;text-decoration:none}
 .ph .go.w{background:#25D366;color:#06301A;margin-top:6px}
 .sh{display:flex;justify-content:space-between;align-items:center;font-size:13px;padding-bottom:8px;border-bottom:0.5px solid var(--line)}
 .sh span{color:var(--p);font-weight:600}
-.sb{margin:10px 0;border-radius:8px;background:var(--p);color:#fff;text-align:center;padding:14px 8px;font-size:13px;font-weight:600}
+.shb{margin:10px 0;border-radius:8px;background:var(--p);color:#fff;text-align:center;padding:14px 8px;font-size:13px;font-weight:600}
 .pt .ad{font-style:normal;margin-top:6px;text-align:center;border-radius:6px;padding:4px;background:var(--a);color:#2B1700;font-weight:600;font-size:11px}
 .info h4{margin:0 0 4px;font-size:18px;font-weight:600}
 .info p{margin:0 0 10px;color:var(--muted);font-size:13px}

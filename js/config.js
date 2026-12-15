@@ -24,13 +24,10 @@ window.CAJA_CONFIG = {
      icono: kitchen | diamond | glass | book
      logo: ruta de una imagen (ej. "img/clientes/taqueria.webp"); si se deja vacío se usa el ícono.
      La sección se oculta sola si hay menos de "minClientes" clientes. */
-  minClientes: 3,
-  mostrarMarcadorLogo: true, // casilla punteada "Tu logo"; ponlo en false al tener clientes reales
+  minClientes: 1,
+  mostrarMarcadorLogo: false, // casilla punteada "Tu logo"; ponlo en false al tener clientes reales
   clientes: [
-    { nombre: "Taquería", icono: "kitchen", logo: "" },
-    { nombre: "Joyería",  icono: "diamond", logo: "" },
-    { nombre: "Salón",    icono: "glass",   logo: "" },
-    { nombre: "Papelería", icono: "book",   logo: "" }
+    { nombre: "Villa de Torres", icono: "diamond", logo: "img/clientes/villa-de-torres.webp" }
   ],
 
   /* --- "Míralo en acción" ---
@@ -45,8 +42,10 @@ window.CAJA_CONFIG = {
       puntos: ["Diseño pensado para tu negocio", "Se abre al escanear un código QR", "Cambias precios sin rediseñar todo"], imagen: "" },
     { titulo: "Invitación para compartir", frase: "Tus invitados la abren desde WhatsApp y confirman asistencia.",
       puntos: ["Confirmación de asistencia", "Mapa del lugar", "Cuenta regresiva al evento"], imagen: "" },
-    { titulo: "Tu página o tienda en línea", frase: "Tu negocio abierto todo el día: catálogo, carrito y pedidos por WhatsApp.",
-      puntos: ["Catálogo con fotos y precios", "Pedidos directo a tu WhatsApp", "Se ve bien en celular y computadora"], imagen: "" }
+    { titulo: "Tu página web", frase: "Presenta tu negocio con una página clara, rápida y fácil de encontrar.",
+      puntos: ["Servicios, galería y contacto", "Botón directo a tu WhatsApp", "Se ve bien en celular y computadora"], imagen: "img/capturas/pagina-web.webp" },
+    { titulo: "Tu tienda en línea", frase: "Tu negocio abierto todo el día: catálogo, carrito y pedidos por WhatsApp.",
+      puntos: ["Catálogo con fotos y precios", "Carrito de compras", "Pedidos directo a tu WhatsApp"], imagen: "" }
   ],
 
   /* --- Demo interactiva (primera sub-pestaña de "Menú digital") ---
