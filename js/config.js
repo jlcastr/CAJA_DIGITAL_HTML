@@ -44,7 +44,9 @@ window.CAJA_CONFIG = {
     { titulo: "Menú digital a tu estilo", frase: "Hojea tres ejemplos reales de diseño: marisquería, cafetería y restaurante.",
       puntos: ["Diseño pensado para tu negocio", "Se abre al escanear un código QR", "Cambias precios sin rediseñar todo"], imagen: "" },
     { titulo: "Invitación para compartir", frase: "Tus invitados la abren desde WhatsApp y confirman asistencia.",
-      puntos: ["Confirmación de asistencia", "Mapa del lugar", "Cuenta regresiva al evento"], imagen: "" }
+      puntos: ["Confirmación de asistencia", "Mapa del lugar", "Cuenta regresiva al evento"], imagen: "" },
+    { titulo: "Tu página o tienda en línea", frase: "Tu negocio abierto todo el día: catálogo, carrito y pedidos por WhatsApp.",
+      puntos: ["Catálogo con fotos y precios", "Pedidos directo a tu WhatsApp", "Se ve bien en celular y computadora"], imagen: "" }
   ],
 
   /* --- Demo interactiva (primera sub-pestaña de "Menú digital") ---
