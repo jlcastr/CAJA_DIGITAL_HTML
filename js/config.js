@@ -72,14 +72,14 @@ window.CAJA_CONFIG = {
      precio "Cotiza" muestra el botón "Pedir cotización". */
   paquetes: [
     { servicio: "Invitaciones", items: [
-      { nombre: "Básica", precio: "$600", puntos: ["Diseño con tus datos", "Mapa del lugar", "Enlace para compartir"] },
-      { nombre: "Con confirmación", precio: "$1,100", popular: true, puntos: ["Todo lo de Básica", "Confirmación de asistencia", "Lista de invitados"] },
-      { nombre: "Premium", precio: "$1,800", puntos: ["Todo lo anterior", "Música y galería de fotos", "Cuenta regresiva al evento"] }
+      { nombre: "Básica", precio: "$150", puntos: ["Diseño con tus datos", "Mapa del lugar", "Enlace para compartir"] },
+      { nombre: "Con confirmación", precio: "$250", popular: true, puntos: ["Todo lo de Básica", "Confirmación de asistencia", "Lista de invitados"] },
+      { nombre: "Premium", precio: "$400", puntos: ["Todo lo anterior", "Música y galería de fotos", "Cuenta regresiva al evento"] }
     ]},
     { servicio: "Menús digitales", items: [
-      { nombre: "Menú QR", precio: "$900", puntos: ["Menú con tus platillos", "Código QR para las mesas", "Cambios de precios"] },
-      { nombre: "Con pedidos", precio: "$2,200", popular: true, puntos: ["Todo lo de Menú QR", "Pedidos desde el celular", "Aviso directo a cocina"] },
-      { nombre: "Completo", precio: "$3,800", puntos: ["Todo lo anterior", "Reportes de ventas", "Soporte mensual"] }
+      { nombre: "Menú QR", precio: "$350", puntos: ["Menú con tus platillos", "Código QR para las mesas", "Cambios de precios"] },
+      { nombre: "Con pedidos", precio: "$900", popular: true, puntos: ["Todo lo de Menú QR", "Pedidos desde el celular", "Aviso directo a cocina"] },
+      { nombre: "Completo", precio: "$1,800", puntos: ["Todo lo anterior", "Reportes de ventas", "Soporte mensual"] }
     ]},
     { servicio: "Sistemas de venta", items: [
       { nombre: "Punto de venta", precio: "$4,500", puntos: ["Ventas y tickets", "Corte de caja diario", "Capacitación incluida"] },
